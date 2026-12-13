@@ -1,15 +1,312 @@
-<!doctype html>
-<html lang="it">
-<head>
 <meta charset="utf-8">
-<title>Pagina spostata</title>
-<meta name="robots" content="noindex">
-<link rel="canonical" href="https://www.chiaritu.it/giochi/delete-data.html">
-<meta http-equiv="refresh" content="0; url=https://www.chiaritu.it/giochi/delete-data.html">
-<script>location.replace('https://www.chiaritu.it/giochi/delete-data.html' + location.search + location.hash);</script>
-</head>
-<body>
-<p>Questa pagina si è spostata su <a href="https://www.chiaritu.it/giochi/delete-data.html">https://www.chiaritu.it/giochi/delete-data.html</a>.</p>
-<p lang="en">This page has moved to <a href="https://www.chiaritu.it/giochi/delete-data.html">https://www.chiaritu.it/giochi/delete-data.html</a>.</p>
-</body>
-</html>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chop & Run — Cancellazione dati</title>
+<meta name="description" content="Come richiedere l'eliminazione dei tuoi dati dal gioco Chop & Run: Zombie Road.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700&display=swap">
+<style>
+  :root{
+    --bg:#f6f1ea; --panel:#fffdf9; --ink:#211a26; --muted:#6b6070;
+    --line:#e4d9cc; --accent:#d1451f; --accent-2:#5c9a2a; --chip-bg:#211a26; --chip-ink:#f6f1ea;
+    --shadow:0 1px 0 #efe7db, 0 18px 40px -28px rgba(33,26,38,.45);
+  }
+  :root:not([data-theme="light"]){ @media (prefers-color-scheme: dark){
+    :root{ --bg:#141019; --panel:#1d1725; --ink:#ece6f1; --muted:#a99fb4; --line:#2f2739;
+      --accent:#ff7a4d; --accent-2:#8fd15a; --chip-bg:#ff7a4d; --chip-ink:#171019;
+      --shadow:0 0 0 1px #241d2e, 0 24px 50px -30px rgba(0,0,0,.7); } } }
+  :root[data-theme="dark"]{ --bg:#141019; --panel:#1d1725; --ink:#ece6f1; --muted:#a99fb4; --line:#2f2739;
+    --accent:#ff7a4d; --accent-2:#8fd15a; --chip-bg:#ff7a4d; --chip-ink:#171019;
+    --shadow:0 0 0 1px #241d2e, 0 24px 50px -30px rgba(0,0,0,.7); }
+  *{box-sizing:border-box}
+  body{background:var(--bg); color:var(--ink); margin:0; padding:0 20px 72px;
+    font-family:"Libre Franklin", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    line-height:1.62; -webkit-font-smoothing:antialiased;}
+  .wrap{max-width:720px; margin:0 auto}
+  header{padding:56px 0 26px; border-bottom:1px solid var(--line)}
+  .brand{display:inline-block; font-family:"Press Start 2P", monospace; font-size:11px; line-height:1.5;
+    letter-spacing:.5px; color:var(--chip-ink); background:var(--chip-bg); padding:9px 12px; border-radius:7px;
+    box-shadow:0 3px 0 rgba(0,0,0,.28);}
+  .brand span{color:var(--accent)}
+  h1{font-size:clamp(26px,5.5vw,36px); line-height:1.12; margin:22px 0 10px; font-weight:700; letter-spacing:-.01em; text-wrap:balance}
+  .sub{color:var(--muted); font-size:15px; margin:0}
+  .meta{display:flex; flex-wrap:wrap; gap:10px 22px; align-items:center; margin-top:20px; font-size:13.5px; color:var(--muted)}
+  .toggle{display:inline-flex; flex-wrap:wrap; border:1px solid var(--line); border-radius:8px; overflow:hidden; margin-left:auto}
+  .toggle button{font:inherit; font-size:13px; font-weight:600; cursor:pointer; border:0; padding:7px 11px; background:transparent; color:var(--muted)}
+  .toggle button[aria-pressed="true"]{background:var(--accent); color:#fff}
+  .toggle button:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+  section{padding:28px 0; border-bottom:1px solid var(--line)} section:last-of-type{border-bottom:0}
+  .eyebrow{font-size:12px; text-transform:uppercase; letter-spacing:.14em; color:var(--accent); font-weight:700; margin:0 0 6px}
+  h2{font-size:20px; font-weight:700; margin:0 0 12px; letter-spacing:-.01em; text-wrap:balance}
+  p{margin:0 0 14px} p:last-child{margin-bottom:0}
+  a{color:var(--accent); text-underline-offset:2px}
+  ol{margin:0; padding-left:22px; display:grid; gap:10px} ol li{padding-left:4px}
+  ul{margin:0; padding-left:0; list-style:none; display:grid; gap:10px}
+  ul li{position:relative; padding-left:26px}
+  ul li::before{content:""; position:absolute; left:6px; top:.62em; width:8px; height:8px; background:var(--accent-2); border-radius:2px; transform:rotate(45deg)}
+  b{font-weight:600}
+  .lead{font-size:17px}
+  .box{margin-top:22px; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:20px 22px; box-shadow:var(--shadow)}
+  .box a{font-weight:600}
+  footer{color:var(--muted); font-size:13px; padding-top:24px; text-align:center}
+  .backlink{font-size:13px}
+  [hidden]{display:none !important}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="brand">CHOP &amp; RUN<br><span>ZOMBIE ROAD</span></div>
+    <h1 data-i18n="title">Eliminazione dei dati</h1>
+    <p class="sub" data-i18n="sub">Come richiedere la cancellazione dei tuoi dati di gioco.</p>
+    <div class="meta">
+      <span data-i18n="app">App: Chop &amp; Run: Zombie Road (Android)</span>
+      <div class="toggle" role="group" aria-label="Lingua / Language">
+        <button type="button" data-lang="it" aria-pressed="true">IT</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang="es" aria-pressed="false">ES</button>
+        <button type="button" data-lang="pt" aria-pressed="false">PT</button>
+        <button type="button" data-lang="de" aria-pressed="false">DE</button>
+        <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div data-block="it">
+      <section>
+        <p class="lead">Questa pagina spiega come chiedere l'<b>eliminazione dei dati</b> associati al tuo profilo del gioco <b>Chop &amp; Run: Zombie Road</b>. Il gioco usa un <b>account anonimo</b> (nessuna email o password), quindi per identificarti ci serve il tuo <b>nickname</b> di gioco.</p>
+      </section>
+      <section>
+        <p class="eyebrow">Come richiederla</p>
+        <h2>Passaggi</h2>
+        <ol>
+          <li>Invia un'email a <a href="mailto:gltucceri@gmail.com">gltucceri@gmail.com</a>.</li>
+          <li>Nell'oggetto scrivi <b>"Cancellazione dati – Chop &amp; Run"</b>.</li>
+          <li>Indica il <b>nickname</b> che usi nel gioco (lo vedi nella schermata iniziale e nelle impostazioni).</li>
+        </ol>
+        <p>Elaboriamo la richiesta e cancelliamo i dati <b>entro 30 giorni</b>, confermandotelo via email.</p>
+      </section>
+      <section>
+        <p class="eyebrow">Cosa viene eliminato</p>
+        <h2>Dati cancellati</h2>
+        <ul>
+          <li>L'<b>account anonimo</b> e il collegamento al dispositivo.</li>
+          <li>Il <b>nickname</b>.</li>
+          <li><b>Punteggi, record, monete e progressi</b> salvati sul cloud.</li>
+        </ul>
+        <p>Dopo la cancellazione <b>non conserviamo</b> questi dati. Nota: gli <b>acquisti</b> sono gestiti da <b>Google Play</b> e i relativi record restano soggetti alle norme di Google, indipendentemente da noi.</p>
+      </section>
+      <section>
+        <div class="box">
+          <p style="margin:0 0 4px"><b>Contatto</b></p>
+          <p style="margin:0"><a href="mailto:gltucceri@gmail.com">gltucceri@gmail.com</a></p>
+          <p class="backlink" style="margin:12px 0 0"><a href="privacy.html" data-backlink>← Informativa sulla privacy</a></p>
+        </div>
+      </section>
+    </div>
+
+    <div data-block="en" hidden>
+      <section>
+        <p class="lead">This page explains how to request deletion of the data associated with your <b>Chop &amp; Run: Zombie Road</b> game profile. The game uses an anonymous account (no email or password), so we need your game nickname to identify you.</p>
+      </section>
+      <section>
+        <p class="eyebrow">How to request it</p>
+        <h2>Steps</h2>
+        <ol>
+          <li>Send an email to <a href="mailto:gltucceri@gmail.com">gltucceri@gmail.com</a>.</li>
+          <li>In the subject, write <b>“Data deletion – Chop &amp; Run”</b>.</li>
+          <li>Include the nickname you use in the game (you can see it on the start screen and in Settings).</li>
+        </ol>
+        <p>We process the request and delete the data within 30 days, confirming it by email.</p>
+      </section>
+      <section>
+        <p class="eyebrow">What is deleted</p>
+        <h2>Deleted data</h2>
+        <ul>
+          <li>The anonymous account and device link.</li>
+          <li>The nickname.</li>
+          <li>Scores, records, coins, and progress saved in the cloud.</li>
+        </ul>
+        <p>After deletion, we do not retain this data. Note: purchases are handled by Google Play and their records remain subject to Google’s policies, independently from us.</p>
+      </section>
+      <section>
+        <div class="box">
+          <p style="margin:0 0 4px"><b>Contact</b></p>
+          <p style="margin:0"><a href="mailto:gltucceri@gmail.com">gltucceri@gmail.com</a></p>
+          <p class="backlink" style="margin:12px 0 0"><a href="privacy.html" data-backlink>← Privacy Policy</a></p>
+        </div>
+      </section>
+    </div>
+
+    <div data-block="es" hidden>
+      <section>
+        <p class="lead">Esta página explica cómo solicitar la eliminación de los datos asociados a tu perfil del juego <b>Chop &amp; Run: Zombie Road</b>. El juego usa una cuenta anónima (sin correo ni contraseña), así que necesitamos tu nickname para identificarte.</p>
+      </section>
+      <section>
+        <p class="eyebrow">Cómo solicitarla</p>
+        <h2>Pasos</h2>
+        <ol>
+          <li>Envía un correo a <a href="mailto:gltucceri@gmail.com">gltucceri@gmail.com</a>.</li>
+          <li>En el asunto escribe <b>«Eliminación de datos – Chop &amp; Run»</b>.</li>
+          <li>Indica el nickname que usas en el juego (lo ves en la pantalla inicial y en Ajustes).</li>
+        </ol>
+        <p>Procesamos la solicitud y eliminamos los datos en un plazo de 30 días, confirmándolo por correo.</p>
+      </section>
+      <section>
+        <p class="eyebrow">Qué se elimina</p>
+        <h2>Datos borrados</h2>
+        <ul>
+          <li>La cuenta anónima y el vínculo con el dispositivo.</li>
+          <li>El nickname.</li>
+          <li>Puntuaciones, récords, monedas y progreso guardados en la nube.</li>
+        </ul>
+        <p>Después de la eliminación no conservamos estos datos. Nota: las compras son gestionadas por Google Play y sus registros siguen sujetos a las normas de Google, independientemente de nosotros.</p>
+      </section>
+      <section>
+        <div class="box">
+          <p style="margin:0 0 4px"><b>Contacto</b></p>
+          <p style="margin:0"><a href="mailto:gltucceri@gmail.com">gltucceri@gmail.com</a></p>
+          <p class="backlink" style="margin:12px 0 0"><a href="privacy.html" data-backlink>← Política de privacidad</a></p>
+        </div>
+      </section>
+    </div>
+
+    <div data-block="pt" hidden>
+      <section>
+        <p class="lead">Esta página explica como solicitar a exclusão dos dados associados ao seu perfil do jogo <b>Chop &amp; Run: Zombie Road</b>. O jogo usa uma conta anônima (sem email ou senha), então precisamos do seu apelido para identificá-lo.</p>
+      </section>
+      <section>
+        <p class="eyebrow">Como solicitar</p>
+        <h2>Passos</h2>
+        <ol>
+          <li>Envie um email para <a href="mailto:gltucceri@gmail.com">gltucceri@gmail.com</a>.</li>
+          <li>No assunto, escreva <b>“Exclusão de dados – Chop &amp; Run”</b>.</li>
+          <li>Informe o apelido que você usa no jogo (visível na tela inicial e em Configurações).</li>
+        </ol>
+        <p>Processamos a solicitação e excluímos os dados em até 30 dias, confirmando por email.</p>
+      </section>
+      <section>
+        <p class="eyebrow">O que é excluído</p>
+        <h2>Dados removidos</h2>
+        <ul>
+          <li>A conta anônima e o vínculo com o dispositivo.</li>
+          <li>O apelido.</li>
+          <li>Pontuações, recordes, moedas e progresso salvos na nuvem.</li>
+        </ul>
+        <p>Após a exclusão, não mantemos esses dados. Observação: compras são gerenciadas pelo Google Play e seus registros permanecem sujeitos às regras do Google, independentemente de nós.</p>
+      </section>
+      <section>
+        <div class="box">
+          <p style="margin:0 0 4px"><b>Contato</b></p>
+          <p style="margin:0"><a href="mailto:gltucceri@gmail.com">gltucceri@gmail.com</a></p>
+          <p class="backlink" style="margin:12px 0 0"><a href="privacy.html" data-backlink>← Política de privacidade</a></p>
+        </div>
+      </section>
+    </div>
+
+    <div data-block="de" hidden>
+      <section>
+        <p class="lead">Diese Seite erklärt, wie du die Löschung der Daten deines Chop &amp; Run-Profils beantragen kannst. Das Spiel nutzt ein anonymes Konto (keine E-Mail, kein Passwort), daher benötigen wir deinen Spielernamen zur Identifizierung.</p>
+      </section>
+      <section>
+        <p class="eyebrow">Wie du sie beantragst</p>
+        <h2>Schritte</h2>
+        <ol>
+          <li>Sende eine E-Mail an <a href="mailto:gltucceri@gmail.com">gltucceri@gmail.com</a>.</li>
+          <li><b>Betreff:</b> <b>„Datenlöschung – Chop &amp; Run“</b>.</li>
+          <li>Gib deinen Spielernamen an (sichtbar im Startbildschirm und in den Einstellungen).</li>
+        </ol>
+        <p>Wir löschen die Daten innerhalb von 30 Tagen und bestätigen dies per E-Mail.</p>
+      </section>
+      <section>
+        <p class="eyebrow">Was gelöscht wird</p>
+        <h2>Gelöschte Daten</h2>
+        <ul>
+          <li>Das anonyme Konto und die Geräteverknüpfung.</li>
+          <li>Der Spielername.</li>
+          <li>Punktestände, Rekorde, Münzen und Fortschritt in der Cloud.</li>
+        </ul>
+        <p>Nach der Löschung speichern wir diese Daten nicht weiter. Hinweis: Käufe werden von Google Play verwaltet und deren Aufzeichnungen bleiben unabhängig von uns bestehen.</p>
+      </section>
+      <section>
+        <div class="box">
+          <p style="margin:0 0 4px"><b>Kontakt</b></p>
+          <p style="margin:0"><a href="mailto:gltucceri@gmail.com">gltucceri@gmail.com</a></p>
+          <p class="backlink" style="margin:12px 0 0"><a href="privacy.html" data-backlink>← Datenschutzerklärung</a></p>
+        </div>
+      </section>
+    </div>
+
+    <div data-block="fr" hidden>
+      <section>
+        <p class="lead">Cette page explique comment demander la suppression des données associées à ton profil du jeu <b>Chop &amp; Run: Zombie Road</b>. Le jeu utilise un compte anonyme (aucun email ou mot de passe), donc pour t’identifier nous avons besoin de ton pseudonyme de jeu.</p>
+      </section>
+      <section>
+        <p class="eyebrow">Comment la demander</p>
+        <h2>Étapes</h2>
+        <ol>
+          <li>Envoie un email à <a href="mailto:gltucceri@gmail.com">gltucceri@gmail.com</a>.</li>
+          <li>Dans l’objet, écris <b>« Suppression des données – Chop &amp; Run »</b>.</li>
+          <li>Indique le pseudonyme que tu utilises dans le jeu (visible sur l’écran d’accueil et dans les paramètres).</li>
+        </ol>
+        <p>Nous traitons la demande et supprimons les données sous 30 jours, en te le confirmant par email.</p>
+      </section>
+      <section>
+        <p class="eyebrow">Ce qui est supprimé</p>
+        <h2>Données effacées</h2>
+        <ul>
+          <li>Le compte anonyme et le lien avec l’appareil.</li>
+          <li>Le pseudonyme.</li>
+          <li>Scores, records, pièces et progression enregistrés dans le cloud.</li>
+        </ul>
+        <p>Après la suppression, nous ne conservons pas ces données. Note : les achats sont gérés par Google Play et leurs enregistrements restent soumis aux règles de Google, indépendamment de nous.</p>
+      </section>
+      <section>
+        <div class="box">
+          <p style="margin:0 0 4px"><b>Contact</b></p>
+          <p style="margin:0"><a href="mailto:gltucceri@gmail.com">gltucceri@gmail.com</a></p>
+          <p class="backlink" style="margin:12px 0 0"><a href="privacy.html" data-backlink>← Politique de confidentialité</a></p>
+        </div>
+      </section>
+    </div>
+
+    <footer data-i18n="footer">© 2026 Giovanni Luca Tucceri. Tutti i diritti riservati. · Chop &amp; Run: Zombie Road · gltucceri@gmail.com</footer>
+  </main>
+</div>
+
+<script>
+  (function(){
+    var LANGS = ['it','en','es','pt','de','fr'];
+    var T = {
+      it:{title:'Eliminazione dei dati', sub:'Come richiedere la cancellazione dei tuoi dati di gioco.', app:'App: Chop &amp; Run: Zombie Road (Android)', footer:'© 2026 Giovanni Luca Tucceri. Tutti i diritti riservati. · Chop &amp; Run: Zombie Road · gltucceri@gmail.com'},
+      en:{title:'Data deletion', sub:'How to request deletion of your game data.', app:'App: Chop &amp; Run: Zombie Road (Android)', footer:'© 2026 Giovanni Luca Tucceri. All rights reserved. · Chop &amp; Run: Zombie Road · gltucceri@gmail.com'},
+      es:{title:'Eliminación de datos', sub:'Cómo solicitar la eliminación de tus datos de juego.', app:'App: Chop &amp; Run: Zombie Road (Android)', footer:'© 2026 Giovanni Luca Tucceri. Todos los derechos reservados. · Chop &amp; Run: Zombie Road · gltucceri@gmail.com'},
+      pt:{title:'Exclusão de dados', sub:'Como solicitar a exclusão dos seus dados de jogo.', app:'App: Chop &amp; Run: Zombie Road (Android)', footer:'© 2026 Giovanni Luca Tucceri. Todos os direitos reservados. · Chop &amp; Run: Zombie Road · gltucceri@gmail.com'},
+      de:{title:'Datenlöschung', sub:'Wie du die Löschung deiner Spieldaten beantragen kannst.', app:'App: Chop &amp; Run: Zombie Road (Android)', footer:'© 2026 Giovanni Luca Tucceri. Alle Rechte vorbehalten. · Chop &amp; Run: Zombie Road · gltucceri@gmail.com'},
+      fr:{title:'Suppression des données', sub:'Comment demander la suppression de tes données de jeu.', app:'App : Chop &amp; Run: Zombie Road (Android)', footer:'© 2026 Giovanni Luca Tucceri. Tous droits réservés. · Chop &amp; Run: Zombie Road · gltucceri@gmail.com'},
+    };
+    var buttons = document.querySelectorAll('.toggle button');
+    var i18n = document.querySelectorAll('[data-i18n]');
+    var backlinks = document.querySelectorAll('[data-backlink]');
+    function apply(lang){
+      if (LANGS.indexOf(lang) < 0) lang = 'it';
+      LANGS.forEach(function(l){
+        var b = document.querySelector('[data-block="' + l + '"]');
+        if (b) b.hidden = (l !== lang);
+      });
+      i18n.forEach(function(el){ el.innerHTML = T[lang][el.getAttribute('data-i18n')]; });
+      backlinks.forEach(function(a){ a.setAttribute('href', 'privacy.html?lang=' + lang); });
+      buttons.forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
+      document.documentElement.lang = lang;
+      try{ localStorage.setItem('choprun_privacy_lang', lang); }catch(e){}
+    }
+    buttons.forEach(function(b){ b.addEventListener('click', function(){ apply(b.dataset.lang); }); });
+    // Priorita': ?lang=xx > scelta salvata (condivisa con la pagina privacy) > lingua del browser > italiano.
+    var lang = '';
+    var m = /[?&]lang=([a-z]{2})/.exec(location.search);
+    if (m) lang = m[1];
+    if (!lang) { try{ lang = localStorage.getItem('choprun_privacy_lang') || ''; }catch(e){} }
+    if (!lang) { lang = (navigator.language || 'it').slice(0, 2).toLowerCase(); }
+    apply(lang);
+  })();
+</script>
